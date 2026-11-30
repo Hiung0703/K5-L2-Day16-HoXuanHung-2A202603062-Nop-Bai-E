@@ -1,0 +1,9 @@
+source_class,target_class,action,rule,version
+Car,vehicle,converted,Gộp Car vào vehicle; giữ box hợp lệ,v1-kitti
+Van,vehicle,converted,Gộp Van vào vehicle; giữ box hợp lệ,v1-kitti
+Truck,vehicle,converted,Gộp Truck vào vehicle; giữ box hợp lệ,v1-kitti
+Pedestrian,person,converted,Đổi Pedestrian thành person; giữ box hợp lệ,v1-kitti
+Cyclist,cyclist,converted,Giữ lớp Cyclist thành cyclist; giữ box hợp lệ,v1-kitti
+DontCare,,review,Giữ tọa độ; đặt ignore=true; không gán lớp đích,v1-kitti
+Tram,,review,Chưa có lớp đích tương ứng,v1-kitti
+Misc,,review,Chưa xác định chắc ngữ nghĩa,v1-kitti

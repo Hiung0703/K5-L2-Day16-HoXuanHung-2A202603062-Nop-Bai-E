@@ -1,0 +1,13 @@
+﻿{
+    "images":  60,
+    "annotations":  60,
+    "baseline_correct":  0,
+    "baseline_accuracy":  0,
+    "proposed_correct":  60,
+    "proposed_accuracy":  1,
+    "bad_boxes":  [
+
+                  ],
+    "image_dimensions":  "verified from PNG files",
+    "coordinate_tolerance_px":  0
+}

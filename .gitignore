@@ -1,0 +1,42 @@
+# Python environments and caches
+.venv/
+python312/
+__pycache__/
+*.pyc
+
+# Local installers and downloaded model weights
+python-*.exe
+python-*.zip
+get-pip.py
+*.pt
+
+# Datasets and generated image artifacts
+E/kitti/
+E/evidence/overlays/
+E/evidence/yolo_smoke/
+E/evidence/*.zip
+*.zip
+
+# Local/editor files and secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.secret
+.vscode/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Other assignment templates and local source material
+/A/
+/B/
+/C/
+/D/
+/*.pdf
+
+# Presentation render previews
+E/rendered_slides/
+E/rendered_slides_final/

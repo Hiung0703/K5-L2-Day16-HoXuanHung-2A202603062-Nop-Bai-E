@@ -1,0 +1,23 @@
+﻿{
+  "schema": "day16-codex-v1",
+  "group_id": "NHOM-HUNG-XUAN-THU",
+  "track": "E",
+  "status": "completed",
+  "protocol": {
+    "pool": "KITTI Object Detection training labels, v2012",
+    "evaluation_unit": "annotation",
+    "baseline": {
+      "name": "Giá»¯/Ä‘á»•i tÃªn trá»±c tiáº¿p lá»›p KITTI nguá»“n",
+      "seed": null
+    },
+    "proposed": {
+      "name": "Mapping KITTI sang lá»›p Ä‘Ã­ch vÃ  kiá»ƒm tra box/ca biÃªn",
+      "seed": null
+    },
+    "split_rule": "Chá»‰ dÃ¹ng 60 annotation tá»« training labels; khÃ³a danh sÃ¡ch trÆ°á»›c khi so sÃ¡nh; khÃ´ng dÃ¹ng test set.",
+    "verification_rule": "Káº¿t quáº£ pháº£i khá»›p lá»›p Ä‘Ã­ch, status, ignore vÃ  tá»a Ä‘á»™ box ká»³ vá»ng; box converted pháº£i há»£p lá»‡ trong áº£nh.",
+    "tolerance_px": 0,
+    "target_guideline": "Car/Van/Truck -> vehicle; Pedestrian -> person; Cyclist -> cyclist; DontCare/Tram/Misc -> review.",
+    "box_coordinates": "xyxy_pixel"
+  }
+}
