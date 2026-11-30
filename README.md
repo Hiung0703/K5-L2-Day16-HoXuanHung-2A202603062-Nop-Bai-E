@@ -2,6 +2,8 @@
 
 Repo nộp bài của nhóm Hùng — Xuân Anh — Thư cute.
 
+> **Hồ sơ nộp bài đầy đủ:** [Mở toàn bộ thư mục E](E/)
+
 ## 1. Mục tiêu bài toán
 
 Xây dựng một PoC chuyển nhãn từ bộ dữ liệu KITTI sang quy tắc nhãn đích của nhóm, đồng thời kiểm tra:
@@ -83,6 +85,7 @@ Kết quả được ghi vào thư mục [E/evidence](E/evidence).
 - Mapping: [E/evidence/mapping.csv](E/evidence/mapping.csv)
 - Báo cáo cuối: [E/FINAL_REPORT.md](E/FINAL_REPORT.md)
 - Slide trình bày: [E/Day16_E_KITTI_Presentation.pptx](E/Day16_E_KITTI_Presentation.pptx)
+- Tự audit và tự chấm: [E/AUDIT_AND_SCORE.md](E/AUDIT_AND_SCORE.md)
 
 ## 8. Phân công nhóm
 

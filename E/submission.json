@@ -7,15 +7,15 @@
     "pool": "KITTI Object Detection training labels, v2012",
     "evaluation_unit": "annotation",
     "baseline": {
-      "name": "Giá»¯/Ä‘á»•i tÃªn trá»±c tiáº¿p lá»›p KITTI nguá»“n",
+      "name": "Giữ hoặc đổi tên trực tiếp lớp KITTI nguồn",
       "seed": null
     },
     "proposed": {
-      "name": "Mapping KITTI sang lá»›p Ä‘Ã­ch vÃ  kiá»ƒm tra box/ca biÃªn",
+      "name": "Mapping KITTI sang lớp đích và kiểm tra box/ca biên",
       "seed": null
     },
-    "split_rule": "Chá»‰ dÃ¹ng 60 annotation tá»« training labels; khÃ³a danh sÃ¡ch trÆ°á»›c khi so sÃ¡nh; khÃ´ng dÃ¹ng test set.",
-    "verification_rule": "Káº¿t quáº£ pháº£i khá»›p lá»›p Ä‘Ã­ch, status, ignore vÃ  tá»a Ä‘á»™ box ká»³ vá»ng; box converted pháº£i há»£p lá»‡ trong áº£nh.",
+    "split_rule": "Chỉ dùng 60 annotation từ training labels; khóa danh sách trước khi so sánh; không dùng test set.",
+    "verification_rule": "Kết quả phải khớp lớp đích, status, ignore và tọa độ box kỳ vọng; box converted phải hợp lệ trong ảnh.",
     "tolerance_px": 0,
     "target_guideline": "Car/Van/Truck -> vehicle; Pedestrian -> person; Cyclist -> cyclist; DontCare/Tram/Misc -> review.",
     "box_coordinates": "xyxy_pixel"
