@@ -36,6 +36,6 @@ Kết quả 100% chỉ phản ánh 10 ca mô phỏng được thiết kế để
 
 ## Phân công
 
-- Hùng: thiết kế thí nghiệm, chốt quy tắc, tổng hợp và trình bày.
-- Xuân Anh: manifest, mapping và quyền sử dụng dữ liệu.
-- Thư cute: annotations, expected, QA và tính tỷ lệ.
+- Hồ Xuân Hùng (2A202603062): thiết kế thí nghiệm, chốt quy tắc, tổng hợp và trình bày.
+- Nguyễn Xuân Anh (2A202603117): manifest, mapping và quyền sử dụng dữ liệu.
+- Nguyễn Anh Thư (2A202603084): annotations, expected, QA và tính tỷ lệ.

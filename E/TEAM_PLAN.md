@@ -2,9 +2,9 @@
 
 ## 1. Thông tin nhóm
 
-- **Hùng**: Lead, thiết kế thí nghiệm và tổng hợp báo cáo.
-- **Xuân Anh**: Phụ trách dữ liệu và mapping.
-- **Thư cute**: QA, kiểm tra annotation và tính kết quả.
+- **Hồ Xuân Hùng (2A202603062)**: Lead, thiết kế thí nghiệm và tổng hợp báo cáo.
+- **Nguyễn Xuân Anh (2A202603117)**: Phụ trách dữ liệu và mapping.
+- **Nguyễn Anh Thư (2A202603084)**: QA, kiểm tra annotation và tính kết quả.
 
 ## 2. Mục tiêu bài E
 
@@ -79,9 +79,9 @@ Cải thiện: +30 điểm phần trăm.
 
 ## 5. Phân công công việc
 
-### Hùng - Lead
+### Hồ Xuân Hùng - Lead
 
-Hùng chịu trách nhiệm giữ mục tiêu chung và ghép kết quả của hai bạn còn lại.
+Hồ Xuân Hùng chịu trách nhiệm giữ mục tiêu chung và ghép kết quả của hai bạn còn lại.
 
 Việc cần làm:
 
@@ -90,22 +90,22 @@ Việc cần làm:
 3. Chốt định nghĩa của `converted`, `review`, `blocked`.
 4. Chốt dung sai pixel trong `tolerance_px`.
 5. Chốt danh sách ca kiểm thử trước khi chạy baseline/proposed.
-6. Kiểm tra Xuân Anh lập mapping đúng với quy tắc đã thống nhất.
-7. Kiểm tra Thư cute tính điểm đúng.
+6. Kiểm tra Nguyễn Xuân Anh lập mapping đúng với quy tắc đã thống nhất.
+7. Kiểm tra Nguyễn Anh Thư tính điểm đúng.
 8. Điền và hoàn thiện [submission.json](./submission.json).
 9. Viết phần mục tiêu, phương pháp, kết quả, hạn chế và đóng góp thành viên.
 10. Chuẩn bị phần thuyết trình: nhóm đang giải quyết vấn đề gì, baseline là gì, proposed tốt hơn ở đâu.
 
-Sản phẩm Hùng bàn giao:
+Sản phẩm Hồ Xuân Hùng bàn giao:
 
 - quy tắc mapping đã chốt;
 - danh sách ca kiểm thử;
 - [submission.json](./submission.json) hoàn chỉnh;
 - phần kết luận và báo cáo cuối.
 
-### Xuân Anh - Dữ liệu và mapping
+### Nguyễn Xuân Anh - Dữ liệu và mapping
 
-Xuân Anh chịu trách nhiệm đảm bảo dữ liệu có nguồn gốc rõ và quy tắc chuyển nhãn có thể giải thích.
+Nguyễn Xuân Anh chịu trách nhiệm đảm bảo dữ liệu có nguồn gốc rõ và quy tắc chuyển nhãn có thể giải thích.
 
 Việc cần làm:
 
@@ -115,18 +115,18 @@ Việc cần làm:
 4. Lập [evidence/mapping.csv](./evidence/mapping.csv).
 5. Ghi rõ phiên bản quy tắc, ví dụ `v1`.
 6. Kiểm tra tất cả `source_class` trong annotations đều có trong mapping hoặc được đánh dấu là `review/blocked`.
-7. Gửi cho Hùng danh sách mapping cuối cùng.
+7. Gửi cho Hồ Xuân Hùng danh sách mapping cuối cùng.
 
-Sản phẩm Xuân Anh bàn giao:
+Sản phẩm Nguyễn Xuân Anh bàn giao:
 
 - [data_manifest.csv](./data_manifest.csv);
 - [evidence/mapping.csv](./evidence/mapping.csv);
 - bảng giải thích ngắn cho từng quy tắc mapping;
 - danh sách các lớp chưa xử lý được.
 
-### Thư cute - QA và tính điểm
+### Nguyễn Anh Thư - QA và tính điểm
 
-Thư cute chịu trách nhiệm kiểm tra annotation độc lập và tính kết quả.
+Nguyễn Anh Thư chịu trách nhiệm kiểm tra annotation độc lập và tính kết quả.
 
 Việc cần làm:
 
@@ -142,9 +142,9 @@ Việc cần làm:
 6. Kiểm tra `ignore`, `target_class` và `status` có nhất quán.
 7. Tính tỷ lệ đúng của baseline và proposed.
 8. Ghi ít nhất một ca sai và giải thích nguyên nhân.
-9. Gửi bảng kết quả cho Hùng kiểm tra lần cuối.
+9. Gửi bảng kết quả cho Hồ Xuân Hùng kiểm tra lần cuối.
 
-Sản phẩm Thư cute bàn giao:
+Sản phẩm Nguyễn Anh Thư bàn giao:
 
 - [evidence/annotations.csv](./evidence/annotations.csv);
 - bảng tính kết quả;
@@ -155,7 +155,7 @@ Sản phẩm Thư cute bàn giao:
 
 ### Giai đoạn 1 - Chốt thiết kế
 
-Hùng đưa ra quy tắc ban đầu. Xuân Anh kiểm tra mapping có phù hợp dữ liệu không. Thư cute kiểm tra các quy tắc đó có tạo ra ca kiểm thử đo được không.
+Hồ Xuân Hùng đưa ra quy tắc ban đầu. Nguyễn Xuân Anh kiểm tra mapping có phù hợp dữ liệu không. Nguyễn Anh Thư kiểm tra các quy tắc đó có tạo ra ca kiểm thử đo được không.
 
 Không được điền kết quả trước khi thống nhất `expected`.
 
@@ -163,9 +163,9 @@ Không được điền kết quả trước khi thống nhất `expected`.
 
 Thứ tự nên làm:
 
-1. Xuân Anh hoàn thành manifest và mapping.
-2. Thư cute lập annotations và expected.
-3. Hùng kiểm tra tính nhất quán giữa ba file.
+1. Nguyễn Xuân Anh hoàn thành manifest và mapping.
+2. Nguyễn Anh Thư lập annotations và expected.
+3. Hồ Xuân Hùng kiểm tra tính nhất quán giữa ba file.
 
 ### Giai đoạn 3 - Chạy và tính điểm
 
@@ -197,16 +197,16 @@ Kiểm tra bốn phần:
 - [ ] Có quyền sử dụng hoặc trạng thái quyền rõ ràng.
 - [ ] Có tử số/mẫu số của từng tỷ lệ.
 - [ ] Có ít nhất một ví dụ sai.
-- [ ] Có phần phân công đóng góp của Hùng, Xuân Anh và Thư cute.
+- [ ] Có phần phân công đóng góp của Hồ Xuân Hùng, Nguyễn Xuân Anh và Nguyễn Anh Thư.
 
 ## 8. Prompt chung cho agent của từng thành viên
 
 Có thể copy prompt tương ứng bên dưới và gửi cho agent riêng.
 
-### Prompt cho agent của Hùng
+### Prompt cho agent của Hồ Xuân Hùng
 
 ```text
-Tôi là Hùng, lead của nhóm 3 người làm Day 16 - đề E.
+Tôi là Hồ Xuân Hùng, lead của nhóm 3 người làm Day 16 - đề E.
 Nhóm đang nghiên cứu việc chuyển annotation từ bộ dữ liệu nguồn sang bộ dữ liệu đích.
 
 Mục tiêu là so sánh:
@@ -214,9 +214,9 @@ Mục tiêu là so sánh:
 2. Proposed: ánh xạ lớp, kiểm tra bounding box, xử lý DontCare/lớp không rõ và đánh dấu review hoặc blocked.
 
 Nhóm có ba người:
-- Hùng: lead, thiết kế thí nghiệm và tổng hợp báo cáo.
-- Xuân Anh: dữ liệu và mapping.
-- Thư cute: QA, annotation và tính điểm.
+- Hồ Xuân Hùng: lead, thiết kế thí nghiệm và tổng hợp báo cáo.
+- Nguyễn Xuân Anh: dữ liệu và mapping.
+- Nguyễn Anh Thư: QA, annotation và tính điểm.
 
 Hãy giúp tôi:
 - kiểm tra thiết kế thí nghiệm có công bằng không;
@@ -228,10 +228,10 @@ Hãy giúp tôi:
 Hãy trả lời bằng checklist hành động cụ thể cho lead.
 ```
 
-### Prompt cho agent của Xuân Anh
+### Prompt cho agent của Nguyễn Xuân Anh
 
 ```text
-Tôi là Xuân Anh, phụ trách dữ liệu và mapping trong nhóm Day 16 - đề E.
+Tôi là Nguyễn Xuân Anh, phụ trách dữ liệu và mapping trong nhóm Day 16 - đề E.
 
 Bài làm chuyển annotation từ lớp nguồn sang lớp đích. Quy tắc dự kiến:
 - pedestrian -> person, converted;
@@ -249,10 +249,10 @@ Hãy giúp tôi kiểm tra mapping, phát hiện quy tắc mâu thuẫn và đ�
 Không tự bịa source_class hoặc sample_id nếu chưa có dữ liệu thật.
 ```
 
-### Prompt cho agent của Thư cute
+### Prompt cho agent của Nguyễn Anh Thư
 
 ```text
-Tôi là Thư cute, phụ trách QA cho nhóm Day 16 - đề E.
+Tôi là Nguyễn Anh Thư, phụ trách QA cho nhóm Day 16 - đề E.
 
 Nhóm so sánh baseline chỉ đổi tên lớp với proposed có mapping + kiểm tra bounding box + xử lý review/blocked.
 Tôi cần lập evidence/annotations.csv với các dòng baseline, proposed và expected.

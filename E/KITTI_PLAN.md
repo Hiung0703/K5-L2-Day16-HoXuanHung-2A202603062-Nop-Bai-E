@@ -76,15 +76,15 @@ Nếu 10 annotation đầu tiên không đủ các ca trên, tìm thêm file lab
 
 ## Các bước cần làm tiếp theo
 
-### Hùng
+### Hồ Xuân Hùng
 
 1. Gửi Lab Coach câu hỏi xác nhận KITTI có được phép dùng không.
 2. Đăng ký/tải KITTI nếu Lab đồng ý.
 3. Chốt target guideline `vehicle/person/cyclist`.
 4. Chọn 5-10 ảnh và khóa danh sách trước khi đánh giá.
-5. Sau khi Xuân Anh và Thư cute hoàn thành, đổi `status` trong [submission.json](./submission.json) thành `completed` cho bản KITTI.
+5. Sau khi Nguyễn Xuân Anh và Nguyễn Anh Thư hoàn thành, đổi `status` trong [submission.json](./submission.json) thành `completed` cho bản KITTI.
 
-### Xuân Anh
+### Nguyễn Xuân Anh
 
 1. Tạo `data_manifest.csv` mới từ các ảnh KITTI đã chọn.
 2. Ghi `source_name=KITTI Object Detection`.
@@ -92,7 +92,7 @@ Nếu 10 annotation đầu tiên không đủ các ca trên, tìm thêm file lab
 4. Đặt `rights_status=review` cho tới khi Lab xác nhận; sau đó mới đổi thành `allowed`.
 5. Cập nhật [evidence/mapping.csv](./evidence/mapping.csv) theo bảng mapping KITTI ở trên.
 
-### Thư cute
+### Nguyễn Anh Thư
 
 1. Đọc label KITTI và ghi từng object thành một dòng.
 2. Lấy width/height từ ảnh PNG tương ứng.

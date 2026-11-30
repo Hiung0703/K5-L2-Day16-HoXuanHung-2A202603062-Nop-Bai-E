@@ -1,6 +1,6 @@
 # Day 16 — Đề E: Chuẩn hóa nhãn KITTI và kiểm chứng bounding box
 
-Repo nộp bài của nhóm Hùng — Xuân Anh — Thư cute.
+Repo nộp bài của nhóm Hồ Xuân Hùng — Nguyễn Xuân Anh — Nguyễn Anh Thư.
 
 > **Hồ sơ nộp bài đầy đủ:** [Mở toàn bộ thư mục E](E/)
 
@@ -89,9 +89,9 @@ Kết quả được ghi vào thư mục [E/evidence](E/evidence).
 
 ## 8. Phân công nhóm
 
-- **Hùng — Lead:** chốt phạm vi, thiết kế protocol, tích hợp pipeline, báo cáo và thuyết trình.
-- **Xuân Anh — Dữ liệu và mapping:** chuẩn bị manifest, kiểm tra nguồn KITTI, xây dựng và rà soát bảng mapping.
-- **Thư cute — QA:** kiểm tra schema CSV/JSON, box bounds, overlay, kết quả baseline/proposed và các ca biên.
+- **Hồ Xuân Hùng (2A202603062) — Lead:** chốt phạm vi, thiết kế protocol, tích hợp pipeline, báo cáo và thuyết trình.
+- **Nguyễn Xuân Anh (2A202603117) — Dữ liệu và mapping:** chuẩn bị manifest, kiểm tra nguồn KITTI, xây dựng và rà soát bảng mapping.
+- **Nguyễn Anh Thư (2A202603084) — QA:** kiểm tra schema CSV/JSON, box bounds, overlay, kết quả baseline/proposed và các ca biên.
 
 ## 9. Hạn chế và bước tiếp theo
 

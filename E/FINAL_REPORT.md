@@ -36,6 +36,6 @@ Baseline sai vì giữ nguyên các lớp KITTI như `Car`, `Pedestrian`, `Cycli
 
 ## 6. Đóng góp nhóm
 
-- Hùng: lead, chốt protocol, theo dõi quyền dữ liệu, tổng hợp và trình bày.
-- Xuân Anh: chuẩn bị dữ liệu, mapping lớp và manifest.
-- Thư cute: QA bbox, overlay, ca biên và kiểm tra kết quả.
+- Hồ Xuân Hùng (2A202603062): lead, chốt protocol, theo dõi quyền dữ liệu, tổng hợp và trình bày.
+- Nguyễn Xuân Anh (2A202603117): chuẩn bị dữ liệu, mapping lớp và manifest.
+- Nguyễn Anh Thư (2A202603084): QA bbox, overlay, ca biên và kiểm tra kết quả.

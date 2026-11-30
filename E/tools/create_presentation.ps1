@@ -37,7 +37,7 @@ function AddTitle($slide, [string]$title, [string]$kicker='ĐỀ E · KITTI') {
   $line.Fill.ForeColor.RGB = $blue
   $line.Line.Visible = 0
 }
-function AddFooter($slide, [string]$text='Nguồn: KITTI Object Detection training split · Nhóm Hùng, Xuân Anh, Thư cute') {
+function AddFooter($slide, [string]$text='Nguồn: KITTI Object Detection training split · Nhóm Hồ Xuân Hùng, Nguyễn Xuân Anh, Nguyễn Anh Thư') {
   AddText $slide $text 42 510 876 18 9 $gray $false 1 | Out-Null
 }
 function AddNotes($slide, [string]$text) {
@@ -58,7 +58,7 @@ AddText $s 'THU THẬP DỮ LIỆU NÂNG CAO' 52 60 700 24 14 $blue $true 1 | Ou
 AddText $s 'Đề E: Mapping và kiểm tra annotation KITTI' 52 115 820 82 38 $navy $true 1 | Out-Null
 AddText $s 'Từ nhãn nguồn thật đến lớp đích có thể kiểm tra được' 56 220 760 40 22 $gray $false 1 | Out-Null
 $bar = $s.Shapes.AddShape(1, 56, 300, 360, 8); $bar.Fill.ForeColor.RGB=$blue; $bar.Line.Visible=0
-AddText $s 'Hùng · Xuân Anh · Thư cute' 56 342 600 30 18 $navy $true 1 | Out-Null
+AddText $s 'Hồ Xuân Hùng · Nguyễn Xuân Anh · Nguyễn Anh Thư' 56 342 760 30 16 $navy $true 1 | Out-Null
 AddText $s 'KITTI Object Detection · training split' 56 382 650 25 16 $gray $false 1 | Out-Null
 AddNotes $s 'Mở đầu: nhóm chọn đề E để chứng minh một quy trình mapping có dữ liệu thật, có quy tắc và có kiểm tra bằng ảnh.'
 
